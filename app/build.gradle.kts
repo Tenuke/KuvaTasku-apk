@@ -33,8 +33,8 @@ android {
         applicationId = "fi.kuvatasku"
         minSdk = 33
         targetSdk = 37
-        versionCode = 51
-        versionName = "1.21"
+        versionCode = 52
+        versionName = "1.22"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         buildConfigField("String", "ONEDRIVE_CLIENT_ID", "\"$oneDriveClientId\"")
         // Henkilökohtaisen OneDriven If-Match ja saman ID:n päivitys varmennettu

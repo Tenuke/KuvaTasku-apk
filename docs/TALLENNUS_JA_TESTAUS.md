@@ -28,6 +28,9 @@ Tee tallennusmuutoksissa myös uudelleenkäynnistys, puuttuva tiedosto, luvan ep
 
 ## Julkaisun todellinen varmennustaso
 
+Versio 1.22 (koonti 52), lähde a2cc0f8971b394af6c2dcd9d597b1eb86ed53981, koottiin 3.12.2026: release-APK/AAB, lint, allekirjoitukset, versiot, release-tila, AAB-rakenne ja tarkistussummat läpäisivät. APK asennettiin Xiaomi 2201116SG / Android 13 -puhelimeen päivityksenä tietoja tyhjentämättä. Palauteluonnoksen avaamista ja vastaanottajaa ei kokeiltu puhelimella. Julkisesti jaetaan sama APK; AAB säilyy yksityisenä. Alla on aiemman version koe.
+
+
 APK 1.21 (koonti 51), lähde `e343b1a06c9c198933d2f71a7675368fb837b64d`, koottiin 2.12.2026. APK/AAB, lint, allekirjoitukset, versionumerot, kehitystilan puuttuminen, AAB-rakenne ja ladattujen liitteiden tarkistussummat tarkistettiin. Release-APK päivitettiin Xiaomi 2201116SG / Android 13 -puhelimeen tietoja tyhjentämättä. Pystysovitus ja logo tarkistettiin kuvakaappauksesta.
 
 Tämä ei ollut koko sovelluksen regressiokoe. Android 14–17:n kattava laitevarmennus, oikea kahden laitteen varmuuskopiointi/palautus ja laaja pilvierien virhekoe ovat edelleen avoimia. Aiempaa rajattua yhden PNG-tiedoston OneDrive-päivityskoetta ei pidä yleistää kaikkiin tiedostomuotoihin, yritystileihin tai oman forkin rekisteröintiin. OneDriven oman haun XMP-tukea ei ole varmennettu.

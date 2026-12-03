@@ -79,7 +79,7 @@ class AboutActivity : ThemedActivity() {
             setOnClickListener {
                 val subject = getString(R.string.kuvatasku_palaute_versio_koonti, info.versionName ?: "–", (info.longVersionCode).toString())
                 val intent = Intent(Intent.ACTION_SENDTO,
-                    Uri.parse("mailto:kuvatasku@gmail.com?subject=" + Uri.encode(subject)))
+                    Uri.parse("mailto:PalauteTasku@gmail.com?subject=" + Uri.encode(subject)))
                 // Käyttäjä kirjoittaa ja lähettää viestin itse sähköpostisovelluksessa.
                 // Osoite jää kopioitavaksi myös ilman asennettua sähköpostisovellusta.
                 try { startActivity(intent) }
@@ -88,7 +88,7 @@ class AboutActivity : ThemedActivity() {
                 }
             }
         }, LinearLayout.LayoutParams(-1, -2))
-        paragraph("kuvatasku@gmail.com")
+        paragraph("PalauteTasku@gmail.com")
         paragraph(getString(R.string.tuetut_puhelimet), heading = true)
         paragraph(getString(R.string.android_13_tai_uudempi))
         root.addView(ScrollView(this).apply { addView(content) }, LinearLayout.LayoutParams(-1, 0, 1f))

@@ -2,9 +2,9 @@
 
 ## Julkaistun lähteen alkuperä
 
-Lähdekoodi julkaistiin 3.12.2026 yksityisen kehitysrepon commitista `cc980ed4a0cf101e1056c568cb2bb2e9cfa16cdd`. Sovelluksen Kotlin-, resurssi-, testi- ja Gradle-tiedostot vastaavat tätä tilannekuvaa. Nykyisen APK:n 1.21 (koonti 51) varsinainen lähdecommit on `e343b1a06c9c198933d2f71a7675368fb837b64d`; niiden välissä on vain dokumentaatiomuutoksia.
+Lähdekoodi päivitettiin 3.12.2026 version 1.22 (koonti 52) lähteeseen `a2cc0f8971b394af6c2dcd9d597b1eb86ed53981`. Julkaistun APK:n lähde on sama commit. Sovelluksen Kotlin-, resurssi-, testi- ja Gradle-tiedostot vastaavat tätä tilannekuvaa. Palautesähköposti on PalauteTasku@gmail.com.
 
-Julkiseen kopioon on lisätty MIT-lisenssi ja kehittäjäohjeet. `tools/onedrive.json` on tarkoituksella tyhjä (`{"clientId":""}`), joten omassa koonnissa OneDrive on pois käytöstä, kunnes määrität oman rekisteröinnin. Julkisen repon vanha julkaisutagi `v1.21-51` sisältää alkuperäisen latausohjeen, ei nyt lisättyä lähdekoodia. Kloonaa `main`-haara. Aiemman APK:n automaattinen Source code -arkisto ei siten sisällä sovelluslähteitä. Tämä julkaisu ei sisällä yksityisen repon Git-historiaa.
+Julkisessa kopiossa säilyvät MIT-lisenssi ja kehittäjäohjeet. `tools/onedrive.json` on tarkoituksella tyhjä (`{"clientId":""}`), joten omassa koonnissa OneDrive on pois käytöstä, kunnes määrität oman rekisteröinnin. Julkisen v1.22-52-tagin lähdearkisto sisältää sovelluskoodin. Vanha v1.21-51-tagi säilyy muuttamatta ja sisältää vain alkuperäisen latausohjeen. Tämä repo ei sisällä yksityisen kehitysrepon Git-historiaa.
 
 ## Koodi alkuun
 

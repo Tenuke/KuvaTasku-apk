@@ -2,7 +2,7 @@
 
 [Lataa uusin asennettava APK Releases-sivulta](https://github.com/Tenuke/KuvaTasku-apk/releases/latest). Valitse Assets-kohdasta `KuvaTasku-<versio>-<koonti>-release.apk`. Sovellus vaatii Android 13:n tai uudemman.
 
-Nykyinen versio: **1.21 (koonti 51)**. [Lataa APK suoraan](https://github.com/Tenuke/KuvaTasku-apk/releases/download/v1.21-51/KuvaTasku-1.21-51-release.apk).
+Nykyinen versio: **1.22 (koonti 52)**. [Lataa APK suoraan](https://github.com/Tenuke/KuvaTasku-apk/releases/download/v1.22-52/KuvaTasku-1.22-52-release.apk).
 
 KuvaTasku on paikallinen kuvamuisti ja galleria: löydä kuvat ja videot omilla tunnisteilla, otsikoilla, selitteillä ja sijainneilla. Kokoelmiin voi järjestää kuvia, videoita ja tekstiä. Paikallinen käyttö toimii ilman Microsoft-tiliä; OneDrive on valinnainen.
 
@@ -30,6 +30,6 @@ KuvaTaskun oma koodi ja dokumentaatio on julkaistu [MIT-lisenssillä](LICENSE). 
 - [Julkisen lähteen varmennus](docs/VARMENNUS.md)
 - [Muutosten tekeminen ja forkit](CONTRIBUTING.md)
 
-Kloonaa `main`-haara: `git clone https://github.com/Tenuke/KuvaTasku-apk.git`. Julkinen lähde on 3.12.2026 julkaistu tilannekuva versiosta 1.21 (koonti 51). Vanhan APK-julkaisun tagi osoittaa aiempaan latausohjeeseen, joten sen automaattinen Source code -arkisto ei sisällä nyt lisättyjä lähteitä. Varsinaisen APK:n sisältöä ei ole muutettu eikä uutta asennuspakettia tehty.
+Kloonaa `main`-haara: `git clone https://github.com/Tenuke/KuvaTasku-apk.git`. Julkinen lähde vastaa versiota 1.22 (koonti 52), jonka palautesähköposti on PalauteTasku@gmail.com. Uuden v1.22-52-julkaisun tagi sisältää sovelluslähteet. Vanhan v1.21-51-tagin automaattinen Source code -arkisto sisältää vain aiemman latausohjeen. Tarkat koonti- ja asennustulokset ovat [varmennusraportissa](docs/VARMENNUS.md).
 
 Oman koonnin OneDrive on oletuksena pois käytöstä. Käyttöönotto tarvitsee oman rekisteröinnin ja allekirjoituksen; paikallinen käyttö toimii ilman niitä. Alkuperäisiä allekirjoitusavaimia tai käyttäjätietoja ei jaeta. Yksityinen kehitysrepo ja julkinen lähdetilannekuva ovat erillisiä, eikä synkronointi ole automaattinen.

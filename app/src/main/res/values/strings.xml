@@ -16,7 +16,7 @@
     <string name="onko_mielessasi_parannus_tai_huomasitko_ongelman_laheta_palautett">"Onko mielessäsi parannus tai huomasitko ongelman? Lähetä palautetta ja auta kehittämään KuvaTaskua."</string>
     <string name="laheta_palautetta">"Lähetä palautetta"</string>
     <string name="kuvatasku_palaute_versio_koonti">"KuvaTasku – palaute (versio %1$s, koonti %2$s)"</string>
-    <string name="sahkopostisovellusta_ei_loytynyt_voit_kopioida_osoitteen_kuvatask">"Sähköpostisovellusta ei löytynyt. Voit kopioida osoitteen kuvatasku@gmail.com."</string>
+    <string name="sahkopostisovellusta_ei_loytynyt_voit_kopioida_osoitteen_kuvatask">"Sähköpostisovellusta ei löytynyt. Voit kopioida osoitteen PalauteTasku@gmail.com."</string>
     <string name="tuetut_puhelimet">"Tuetut puhelimet"</string>
     <string name="android_13_tai_uudempi">"Android 13 tai uudempi."</string>
     <string name="tunnisteet_pilkuilla_tai_riveittain">"Tunnisteet pilkuilla tai riveittäin"</string>

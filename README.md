@@ -1,4 +1,4 @@
-# KuvaTasku – Android APK
+# KuvaTasku – Android-sovellus ja lähdekoodi
 
 [Lataa uusin asennettava APK Releases-sivulta](https://github.com/Tenuke/KuvaTasku-apk/releases/latest). Valitse Assets-kohdasta `KuvaTasku-<versio>-<koonti>-release.apk`. Sovellus vaatii Android 13:n tai uudemman.
 
@@ -19,4 +19,17 @@ KuvaTasku on paikallinen kuvamuisti ja galleria: löydä kuvat ja videot omilla 
 
 Julkaisu sisältää allekirjoitetun release-APK:n sekä `SHA256SUMS.txt`-tarkistussumman. Nykyinen pysyvä allekirjoitus on Android Debug -varmenne, joka on säilytetty aiempien asennusten päivitysyhteensopivuuden vuoksi. Paketti ei ole kehitystilassa. Google Play -kelpoisuutta ei ole varmennettu.
 
-Tämä julkinen repositorio sisältää vain APK:n jakelun ja asennusohjeen. KuvaTaskun lähdekoodi, debug-APK ja Playn AAB pysyvät yksityisessä projektissa. APK ei sisällä käyttäjän kuvia, videoita, merkintöjä tai varmuuskopioita.
+Tämä julkinen repositorio sisältää APK-jakelun, sovelluksen lähdekoodin, testit ja koontiajurit. APK ei sisällä käyttäjän kuvia, videoita, merkintöjä tai varmuuskopioita.
+
+## Lähdekoodi ja kehittäjäohjeet
+
+KuvaTaskun oma koodi ja dokumentaatio on julkaistu [MIT-lisenssillä](LICENSE). Saat tutkia, muuttaa ja forkata projektia lisenssin ehdoin. Riippuvuuksilla on omat [lisenssinsä](THIRD_PARTY_NOTICES.md).
+
+- [Kehittäjälle: koonti, arkkitehtuuri, oma allekirjoitus ja OneDrive](docs/KEHITTAJALLE.md)
+- [Tallennuksen toimintaperiaatteet, testaus ja tunnetut rajat](docs/TALLENNUS_JA_TESTAUS.md)
+- [Julkisen lähteen varmennus](docs/VARMENNUS.md)
+- [Muutosten tekeminen ja forkit](CONTRIBUTING.md)
+
+Kloonaa `main`-haara: `git clone https://github.com/Tenuke/KuvaTasku-apk.git`. Julkinen lähde on 3.12.2026 julkaistu tilannekuva versiosta 1.21 (koonti 51). Vanhan APK-julkaisun tagi osoittaa aiempaan latausohjeeseen, joten sen automaattinen Source code -arkisto ei sisällä nyt lisättyjä lähteitä. Varsinaisen APK:n sisältöä ei ole muutettu eikä uutta asennuspakettia tehty.
+
+Oman koonnin OneDrive on oletuksena pois käytöstä. Käyttöönotto tarvitsee oman rekisteröinnin ja allekirjoituksen; paikallinen käyttö toimii ilman niitä. Alkuperäisiä allekirjoitusavaimia tai käyttäjätietoja ei jaeta. Yksityinen kehitysrepo ja julkinen lähdetilannekuva ovat erillisiä, eikä synkronointi ole automaattinen.

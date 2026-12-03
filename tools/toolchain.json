@@ -1,0 +1,26 @@
+{
+  "jdk": {
+    "directory": "jdk/jdk-17.0.20.1+1",
+    "version": "17.0.20.1",
+    "url": "https://aka.ms/download-jdk/microsoft-jdk-17.0.20.1-windows-x64.zip",
+    "sha256": "3d9006956fc8af5601cd24ffc4f468bef48279c7ebd8171b9bdf90d0aabfbf1f",
+    "archive": "microsoft-jdk-17.0.20.1-windows-x64.zip"
+  },
+  "androidCommandLineTools": {
+    "url": "https://dl.google.com/android/repository/commandlinetools-win-15859902_latest.zip",
+    "sha256": "90ae805d20434428bffcb699c290860f19bb5f66a67e6b330067e3de801fb04a",
+    "bootstrapDirectory": "cmdline-tools/bootstrap-15859902",
+    "archive": "commandlinetools-win-15859902.zip"
+  },
+  "sdkPackages": [
+    "cmdline-tools;22.0",
+    "platforms;android-37.1",
+    "build-tools;37.0.0"
+  ],
+  "sdkFiles": [
+    "cmdline-tools/22.0/bin/sdkmanager.bat",
+    "platforms/android-37.1/android.jar",
+    "build-tools/37.0.0/aapt2.exe"
+  ],
+  "gradleVersion": "9.9.3"
+}

@@ -1,0 +1,19 @@
+# Paikalliset asetukset, työkalut ja generoitu aineisto eivät kuulu lähteisiin.
+.gradle/
+.kotlin/
+**/build/
+local.properties
+.idea/
+*.iml
+*.apk
+*.aab
+*.keystore
+*.jks
+*.clixml
+*signing*.properties
+.env
+.env.*
+local-data/
+*.db
+*.db-shm
+*.db-wal
